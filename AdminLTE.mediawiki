@@ -59,7 +59,7 @@
 </section>
 </pre>
 
-<strong>layouts/control-sidebar.blade.php<strong>
+<strong>layouts/control-sidebar.blade.php</strong>
 <pre>
 <aside class="control-sidebar control-sidebar-dark">
     <form action="{{ route('logout') }}" method="POST">
