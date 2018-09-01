@@ -23,8 +23,8 @@
                     <div class="content">@yield('content')</div>
                     @include('layouts.control-sidebar')
                 </div>
+                @include('layouts.footer')
             </div>
-            @include('layouts.footer')    
         @else
             @yield('content')
         @endif
