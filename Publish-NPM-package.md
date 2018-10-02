@@ -8,3 +8,8 @@ npm adduser
 npm version v1.0.0
 npm publish ./
 ```
+
+Update the package using
+```bash
+npm install single-datepicker@1.0.3 --save-dev
+```
