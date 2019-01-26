@@ -1,1 +1,3 @@
-Welcome to the help wiki!
+# Random Help Codes
+
+* Item list
